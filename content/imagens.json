@@ -1,0 +1,378 @@
+{
+ "arvore-natal": {
+  "w": 637,
+  "h": 914,
+  "larguras": [
+   400,
+   637
+  ],
+  "origem": 1795830372
+ },
+ "base-presentes": {
+  "w": 1380,
+  "h": 1600,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1380
+  ],
+  "origem": 1795830372
+ },
+ "boneco-neve": {
+  "w": 658,
+  "h": 897,
+  "larguras": [
+   400,
+   658
+  ],
+  "origem": 1795830372
+ },
+ "borboleta": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   800,
+   1080
+  ],
+  "origem": 1795830372
+ },
+ "bouquet-natal-mesa": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "bouquet-natal": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "caixa-flores-anjo": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   800,
+   1080
+  ],
+  "origem": 1795830372
+ },
+ "caixa-flores-perto": {
+  "w": 1440,
+  "h": 990,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "caixa-flores": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "caixa-oferta-aberta": {
+  "w": 1440,
+  "h": 1020,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "caixa-oferta-figuras": {
+  "w": 600,
+  "h": 705,
+  "larguras": [
+   400,
+   600
+  ],
+  "origem": 1795830372
+ },
+ "caixa-oferta": {
+  "w": 600,
+  "h": 913,
+  "larguras": [
+   400,
+   600
+  ],
+  "origem": 1795830372
+ },
+ "cogumelo": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   800,
+   1080
+  ],
+  "origem": 1795830372
+ },
+ "copo-feliz-natal": {
+  "w": 656,
+  "h": 898,
+  "larguras": [
+   400,
+   656
+  ],
+  "origem": 1795830372
+ },
+ "duende-magico": {
+  "w": 657,
+  "h": 895,
+  "larguras": [
+   400,
+   657
+  ],
+  "origem": 1795830372
+ },
+ "duende": {
+  "w": 540,
+  "h": 718,
+  "larguras": [
+   400,
+   540
+  ],
+  "origem": 1795830372
+ },
+ "evento-bebe": {
+  "w": 1335,
+  "h": 1430,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1335
+  ],
+  "origem": 1795830372
+ },
+ "evento-chupas-flor": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "evento-copos-tule": {
+  "w": 1440,
+  "h": 1540,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "maos-flores": {
+  "w": 720,
+  "h": 900,
+  "larguras": [
+   400,
+   720
+  ],
+  "origem": 1795830373
+ },
+ "merry-christmas": {
+  "w": 545,
+  "h": 718,
+  "larguras": [
+   400,
+   545
+  ],
+  "origem": 1795830372
+ },
+ "natal-cena-creme": {
+  "w": 1440,
+  "h": 880,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "natal-cena-vermelha": {
+  "w": 1440,
+  "h": 970,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "natal-velas-altas": {
+  "w": 1379,
+  "h": 1600,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1379
+  ],
+  "origem": 1795830372
+ },
+ "pai-natal": {
+  "w": 545,
+  "h": 717,
+  "larguras": [
+   400,
+   545
+  ],
+  "origem": 1795830372
+ },
+ "placa-natural": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   800,
+   1080
+  ],
+  "origem": 1795830372
+ },
+ "presepio": {
+  "w": 545,
+  "h": 717,
+  "larguras": [
+   400,
+   545
+  ],
+  "origem": 1795830372
+ },
+ "presepios-caixas": {
+  "w": 1440,
+  "h": 880,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "soldadinho": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "tres-anoes": {
+  "w": 545,
+  "h": 718,
+  "larguras": [
+   400,
+   545
+  ],
+  "origem": 1795830372
+ },
+ "vaso-menina": {
+  "w": 1080,
+  "h": 1080,
+  "larguras": [
+   400,
+   800,
+   1080
+  ],
+  "origem": 1795830372
+ },
+ "vela-cafe": {
+  "w": 1600,
+  "h": 1600,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1600
+  ],
+  "origem": 1795830372
+ },
+ "vela-caixa-mesa": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "vela-caixa-par": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "vela-caixa": {
+  "w": 1440,
+  "h": 1440,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "vela-copo-flores": {
+  "w": 1440,
+  "h": 1450,
+  "larguras": [
+   400,
+   800,
+   1200,
+   1440
+  ],
+  "origem": 1795830372
+ },
+ "velas-pilar": {
+  "w": 655,
+  "h": 896,
+  "larguras": [
+   400,
+   655
+  ],
+  "origem": 1795830372
+ }
+}

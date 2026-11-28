@@ -1,0 +1,162 @@
+{
+  "categorias": [
+    { "id": "natal", "nome": "Natal", "titulo": "Coleção de Natal 2026", "frase": "Velas em cera de soja com o aroma Christmas Market, ou sem aroma. Encomendas até 15 de dezembro para chegar antes do Natal.", "foto": "base-presentes" },
+    { "id": "velas", "nome": "Velas", "titulo": "Velas", "frase": "Velas em cera de soja 100% natural, feitas e embaladas à mão.", "foto": "vela-caixa" },
+    { "id": "flores", "nome": "Flores em cera", "titulo": "Flores em cera", "frase": "Bouquets e caixas de flores moldadas em cera, flor a flor, que duram para sempre.", "foto": "bouquet-natal" },
+    { "id": "decoracao", "nome": "Decoração", "titulo": "Decoração", "frase": "Peças decorativas em jesmonite e cera, feitas à mão.", "foto": "vaso-menina" }
+  ],
+  "cores": {
+    "branco": { "rotulo": "Branco", "hex": "#F3EEE4" },
+    "vermelho": { "rotulo": "Vermelho", "hex": "#A3202A" },
+    "verde": { "rotulo": "Verde", "hex": "#24553C" },
+    "branco-dourado": { "rotulo": "Branco com detalhes dourados", "hex": "#F3EEE4", "acento": "#C9A24E" }
+  },
+  "aromas": {
+    "christmas-market": "Christmas Market",
+    "sem-aroma": "Sem aroma"
+  },
+  "figuras": {
+    "boneco-neve": "Boneco de neve",
+    "arvore": "Árvore",
+    "floco": "Floco de neve",
+    "estrela": "Estrela",
+    "sino": "Sino",
+    "sinos": "Sinos",
+    "rebucado": "Rebuçado",
+    "rena": "Rena",
+    "pai-natal": "Pai Natal",
+    "gengibre": "Boneco de gengibre"
+  },
+  "produtos": [
+    {
+      "slug": "vela-base-de-presentes", "nome": "Vela Base de Presentes", "categoria": "natal", "preco": 20, "destaque": 1,
+      "descricao": "Uma vela alta e torcida, a sair de uma pilha de presentes. Fica bem na mesa de Natal, acesa ou só a decorar.",
+      "fotos": ["base-presentes"], "alts": ["Vela Base de Presentes, branca, numa mesa de Natal"],
+      "opcoes": { "cor": ["branco", "vermelho", "verde"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["pintado", "Com detalhes pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "soldadinho", "nome": "Soldadinho", "categoria": "natal", "preco": 20, "destaque": 2,
+      "descricao": "O soldadinho de Natal, com os pormenores da farda em relevo.",
+      "fotos": ["soldadinho"], "alts": ["Vela Soldadinho, branca, ao lado de um floco de neve"],
+      "opcoes": { "cor": ["branco", "vermelho", "verde"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["pintado", "Com detalhes pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "caixa-de-oferta", "nome": "Caixa de Oferta Personalizável", "categoria": "natal", "preco": 20, "destaque": 3,
+      "descricao": "Três velas pequenas com detalhes pintados à mão, numa caixa pronta a oferecer. Escolha as três figuras.",
+      "fotos": ["caixa-oferta", "caixa-oferta-figuras", "caixa-oferta-aberta"],
+      "alts": ["Caixa de oferta com três velas: boneco de neve, árvore e floco de neve", "As figuras das velas pequenas, pintadas à mão", "A caixa de oferta aberta, vista de cima"],
+      "opcoes": { "caixa": { "quantas": 3, "figuras": ["boneco-neve", "arvore", "floco", "estrela", "sino", "sinos", "rebucado", "rena", "pai-natal", "gengibre"] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "arvore-de-natal", "nome": "Árvore de Natal", "categoria": "natal", "preco": 12, "destaque": 4,
+      "descricao": "Uma árvore de Natal em camadas, como as de papel, mas em vela.",
+      "fotos": ["arvore-natal"], "alts": ["Vela Árvore de Natal, verde"],
+      "opcoes": { "cor": ["branco", "verde"], "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "presepio", "nome": "Presépio", "categoria": "natal", "preco": 10, "destaque": 5,
+      "descricao": "A Sagrada Família em relevo numa vela oval. Foi a peça mais vendida do Natal de 2024.",
+      "fotos": ["presepio", "presepios-caixas"], "alts": ["Vela Presépio, branca, num suporte", "Várias velas Presépio prontas a embalar"],
+      "opcoes": { "cor": ["branco", "branco-dourado"], "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "velas-pilar-arvore-de-natal", "nome": "Velas Pilar Árvore de Natal", "categoria": "natal", "preco": 5, "destaque": 6,
+      "descricao": "Velas altas e finas, com uma pequena árvore de Natal em relevo no topo. O preço é por vela.",
+      "fotos": ["velas-pilar"], "alts": ["Quatro velas pilar em branco, vermelho e verde, em castiçais"],
+      "opcoes": { "cor": ["branco", "verde", "vermelho"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["dourado", "Com detalhes dourados"], ["prateado", "Com detalhes prateados"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "pai-natal", "nome": "Pai Natal", "categoria": "natal", "preco": 10, "destaque": 7,
+      "descricao": "O Pai Natal sentado, de saco às costas.",
+      "fotos": ["pai-natal", "natal-cena-creme"], "alts": ["Velas Pai Natal, uma branca e uma vermelha", "Pai Natal branco ao lado de uma árvore e de uma rena"],
+      "opcoes": { "cor": ["branco", "vermelho"], "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "copo-feliz-natal", "nome": "Copo Feliz Natal", "categoria": "natal", "preco": 15, "destaque": 8,
+      "descricao": "Vela num copo de vidro com «Feliz Natal» escrito, e uma figura por cima à sua escolha.",
+      "fotos": ["copo-feliz-natal"], "alts": ["Vela no copo Feliz Natal, com uma rena por cima"],
+      "opcoes": { "figura": ["rena", "arvore", "boneco-neve", "estrela", "pai-natal", "floco", "sino", "gengibre"], "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "vela-merry-christmas", "nome": "Vela Merry Christmas", "categoria": "natal", "preco": 15, "destaque": 9,
+      "descricao": "Uma vela de pilar com «Merry Christmas» em relevo, entre folhas e bagas.",
+      "fotos": ["merry-christmas"], "alts": ["Vela Merry Christmas, branca"],
+      "opcoes": { "cor": ["branco", "vermelho", "verde"], "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "boneco-de-neve", "nome": "Boneco de Neve", "categoria": "natal", "preco": 10, "destaque": 10,
+      "descricao": "Um boneco de neve de gorro e cachecol, com um floco de neve nas mãos.",
+      "fotos": ["boneco-neve", "natal-cena-vermelha"], "alts": ["Vela Boneco de Neve, branca", "Boneco de neve ao lado de uma árvore acesa e de um duende"],
+      "opcoes": { "cor": ["branco"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["dourado", "Com detalhes dourados pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "duende", "nome": "Duende", "categoria": "natal", "preco": 8, "destaque": 11,
+      "descricao": "Um duende de barba comprida e gorro bicudo.",
+      "fotos": ["duende"], "alts": ["Vela Duende, branca, com uma flor dourada"],
+      "opcoes": { "cor": ["branco", "vermelho", "verde"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["pintado", "Com detalhes pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "duende-magico", "nome": "Duende Mágico", "categoria": "natal", "preco": 8, "destaque": 12,
+      "descricao": "Um duende alto e esguio, com estrelinhas no gorro.",
+      "fotos": ["duende-magico"], "alts": ["Vela Duende Mágico, branca, com estrelas douradas"],
+      "opcoes": { "cor": ["branco"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["pintado", "Com detalhes pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "3-anoes", "nome": "3 Anões", "categoria": "natal", "preco": 12, "destaque": 13,
+      "descricao": "Três anões empilhados, numa só vela.",
+      "fotos": ["tres-anoes"], "alts": ["Velas 3 Anões, uma branca e uma vermelha"],
+      "opcoes": { "cor": ["branco", "vermelho", "verde"], "pintado": { "preco": 2, "escolhas": [["sem", "Sem detalhes"], ["pintado", "Com detalhes pintados à mão"]] }, "aroma": ["christmas-market", "sem-aroma"] }
+    },
+    {
+      "slug": "vela-em-caixa-de-oferta", "nome": "Vela em Caixa de Oferta", "categoria": "velas", "preco": null,
+      "descricao": "Cada caixa guarda um pedaço de luz, aroma e dedicação: um presente para alguém especial, ou para si.",
+      "fotos": ["vela-caixa", "vela-caixa-par", "vela-caixa-mesa"],
+      "alts": ["Vela numa caixa transparente com laço dourado", "Duas caixas de oferta com velas", "Caixa de oferta ao lado de velas e flores de cera"]
+    },
+    {
+      "slug": "vela-my-coffee", "nome": "Vela My Coffee", "categoria": "velas", "preco": null,
+      "descricao": "Para os amantes de um bom café, ou para quem gosta do cheirinho a café.",
+      "fotos": ["vela-cafe"], "alts": ["Vela numa caneca «My coffee is strong», com paus de canela"]
+    },
+    {
+      "slug": "vela-em-copo-com-flores", "nome": "Vela em Copo com Flores", "categoria": "velas", "preco": null,
+      "descricao": "Uma vela em copo de vidro, com flores de cera por cima.",
+      "fotos": ["vela-copo-flores"], "alts": ["Duas velas em copo, lilás e verde, com flores de cera"]
+    },
+    {
+      "slug": "bouquet-de-natal", "nome": "Bouquet de Natal", "categoria": "flores", "preco": null,
+      "descricao": "Flores de Natal moldadas em cera, em vermelho e azul-petróleo, com folhas douradas.",
+      "fotos": ["bouquet-natal", "bouquet-natal-mesa"], "alts": ["Bouquet de flores de cera vermelhas e azuis", "O bouquet de Natal numa mesa, ao lado de uma moldura"]
+    },
+    {
+      "slug": "caixa-de-flores", "nome": "Caixa de Flores", "categoria": "flores", "preco": null,
+      "descricao": "Flores de cera numa caixa, com um toque de brilho. Para oferecer, ou para se mimar.",
+      "fotos": ["caixa-flores", "caixa-flores-perto"], "alts": ["Caixa com flores de cera em tons de rosa", "As flores de cera vistas de perto"]
+    },
+    {
+      "slug": "caixa-de-flores-com-anjinho", "nome": "Caixa de Flores com Anjinho", "categoria": "flores", "preco": null,
+      "descricao": "Flores de cera em tons de rosa à volta de um anjinho a dormir.",
+      "fotos": ["caixa-flores-anjo"], "alts": ["Caixa redonda com flores de cera e um anjinho"]
+    },
+    {
+      "slug": "vaso-menina", "nome": "Vaso Menina", "categoria": "decoracao", "preco": null,
+      "descricao": "Um pequeno vaso em jesmonite, com uma coroa de flores.",
+      "fotos": ["vaso-menina"], "alts": ["Vaso em jesmonite em forma de menina com uma coroa de flores"]
+    },
+    {
+      "slug": "borboleta", "nome": "Borboleta", "categoria": "decoracao", "preco": null,
+      "descricao": "Uma borboleta amarela, com borboletinhas recortadas nas asas, pousada numa base.",
+      "fotos": ["borboleta"], "alts": ["Borboleta amarela numa base clara"]
+    },
+    {
+      "slug": "cogumelo", "nome": "Cogumelo", "categoria": "decoracao", "preco": null,
+      "descricao": "Um cogumelo verde-menta, pousado numa base.",
+      "fotos": ["cogumelo"], "alts": ["Cogumelo verde-menta numa base clara"]
+    },
+    {
+      "slug": "placa-natural", "nome": "Placa Natural", "categoria": "decoracao", "preco": null,
+      "descricao": "Uma placa com «Natural» em relevo, para pendurar pela fita.",
+      "fotos": ["placa-natural"], "alts": ["Placa branca com a palavra Natural, pendurada numa fita"]
+    }
+  ]
+}

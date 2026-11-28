@@ -1,0 +1,33 @@
+{
+  "nome": "Cast & Glow Studio",
+  "curto": "Cast & Glow",
+  "lema": "Ambientes que inspiram",
+  "slogan": "Cast with intention. Glow with emotion.",
+  "linha": "Velas · Jesmonite · Eventos",
+  "descricao": "Velas artesanais em cera de soja 100% natural, peças em jesmonite e flores em cera, feitas e embaladas à mão em Portugal. Coleção de Natal 2026 e lembranças para eventos.",
+  "frase": "Velas artesanais e peças em jesmonite, feitas e embaladas à mão em Portugal.",
+  "dona": "Susana Estêvão",
+  "antes": "Atelier Susana Estêvão",
+  "email": "studio@castandglow.pt",
+  "whatsapp": "351910490939",
+  "instagram": "studiocastandglow",
+  "dominio": "castandglow.pt",
+  "empresa": {
+    "nome": null,
+    "nif": null,
+    "morada": null
+  },
+  "natal": {
+    "ate": "2026-12-15",
+    "texto": "Encomendas até 15 de dezembro para chegar antes do Natal."
+  },
+  "entrega": {
+    "opcoes": [
+      { "id": "ctt", "nome": "Envio pelos CTT", "nota": "Para todo o país", "portes": null, "morada": true },
+      { "id": "mao", "nome": "Entrega em mão", "nota": "Combinamos o local e a hora", "portes": 0, "morada": false },
+      { "id": "fora", "nome": "Outro país", "nota": "Portes sob consulta: fale comigo antes de pagar", "portes": null, "morada": true, "consulta": true }
+    ]
+  },
+  "pagamentos": ["MB WAY", "Multibanco", "cartão"],
+  "prazo": null
+}
