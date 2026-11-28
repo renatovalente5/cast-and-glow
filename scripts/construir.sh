@@ -8,7 +8,9 @@ cd "$(dirname "$0")/.."
 B="${1:-}"
 S="${2:-http://127.0.0.1:8999}"
 V="$(date +%s | tail -c 7)"
-P="{\"a\":\"$B\",\"b\":\"$B/propostas/b\",\"c\":\"$B/propostas/c\"}"
+# A barrinha de baixo só mostra as propostas enviadas à cliente. A 28 nov 2026 o Renato mandou enviar só a A e a B:
+# a C continua construída em /propostas/c/, mas sem ligação. Para a mostrar outra vez, juntar ,"c":"$B/propostas/c".
+P="{\"a\":\"$B\",\"b\":\"$B/propostas/b\"}"
 node src/build.mjs --variante=a --base="$B" --base-img="$B" --site="$S" --propostas="$P" --saida=_site --versao="$V"
 node src/build.mjs --variante=b --base="$B/propostas/b" --base-img="$B" --site="$S" --propostas="$P" --saida=_site/propostas/b --versao="$V"
 node src/build.mjs --variante=c --base="$B/propostas/c" --base-img="$B" --site="$S" --propostas="$P" --saida=_site/propostas/c --versao="$V"

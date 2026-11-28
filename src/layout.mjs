@@ -10,7 +10,7 @@ function propostas(caminho) {
     const atual = v === CFG.variante;
     return `<a href="${base}${caminho}"${atual ? ' aria-current="true"' : ''}><strong>${v.toUpperCase()}</strong> ${esc(PROPOSTAS[v])}</a>`;
   }).join('');
-  return `<aside class="propostas" aria-label="As três propostas do site" data-fixo-fim><span>Site</span>${links}</aside>`;
+  return `<aside class="propostas" aria-label="Propostas do site" data-fixo-fim><span>Site</span>${links}</aside>`;
 }
 
 /** A gaveta do carrinho (igual nas três; cada proposta veste-a no seu CSS). */
