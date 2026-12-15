@@ -31,7 +31,6 @@ if (CFG.variante === 'a') {
   cpSync(join(raiz, 'assets'), join(saida, 'assets'), { recursive: true, filter: (f) => !f.endsWith('.DS_Store') });
   mkdirSync(join(saida, 'assets', 'dados'), { recursive: true });
   writeFileSync(join(saida, 'assets', 'dados', 'loja.json'), JSON.stringify(dadosLoja()));
-  writeFileSync(join(saida, '.nojekyll'), '');
   writeFileSync(join(saida, 'robots.txt'), CFG.previa ? 'User-agent: *\nDisallow: /\n' : 'User-agent: *\nAllow: /\n');
 }
 

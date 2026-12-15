@@ -62,9 +62,9 @@ if (existsSync(site)) {
     ok(h.includes('name="robots" content="noindex'), `${rel}: a pré-visualização é noindex`);
     const og = h.match(/property="og:image" content="([^"]+)"/)?.[1];
     ok(!!og, `${rel}: tem og:image`);
-    if (og) { const local = og.replace(/^https?:\/\/[^/]+/, '').replace(/^\/cast-and-glow/, ''); ok(existsSync(join(site, local)), `${rel}: og:image existe (${local})`); }
+    if (og) { const local = og.replace(/^https?:\/\/[^/]+/, ''); ok(existsSync(join(site, local)), `${rel}: og:image existe (${local})`); }
     for (const m of h.matchAll(/(?:href|src)="(\/[^"#?]*)"/g)) {
-      const u = m[1].replace(/^\/cast-and-glow/, '') || '/';
+      const u = m[1];
       const alvo = join(site, u.endsWith('/') ? u + 'index.html' : u);
       ok(existsSync(alvo), `${rel}: ligação partida ${m[1]}`);
     }

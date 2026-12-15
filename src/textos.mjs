@@ -107,7 +107,7 @@ ${identificacao(e)}
   <li><strong>Carrinho:</strong> fica guardado só no seu browser (armazenamento local), para não o perder entre páginas. Não usamos cookies nem estatísticas.</li>
 </ul>
 <h2>A quem os damos</h2>
-${destinatariosHtml({ alojamento: 'github-pages', email: 'outro', emailNome: 'O fornecedor do email castandglow.pt', whatsapp: true, instagram: true }, { formato: 'lista' })}
+${destinatariosHtml({ alojamento: 'cloudflare', email: 'outro', emailNome: 'O fornecedor do email castandglow.pt', whatsapp: true, instagram: true }, { formato: 'lista' })}
 <p>${porConfirmar('quem processa os pagamentos (MB WAY, Multibanco e cartão)')}</p>
 <h2>Os seus direitos</h2>
 ${direitosHtml({ email: MARCA.email })}`,
