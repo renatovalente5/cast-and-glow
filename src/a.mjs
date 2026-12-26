@@ -13,6 +13,7 @@ import { paginasDeTexto } from './textos.mjs';
 import { ldInicio } from './layout.mjs';
 import { restaurarLugar } from './lugar.mjs';
 import { livroReclamacoes } from '../legal-comum/index.mjs';
+import { assinatura } from './assinatura-r-digital.mjs';
 
 const NAV = [['/loja/', 'Loja'], ['/loja/natal/', 'Natal'], ['/eventos/', 'Eventos'], ['/sobre/', 'Sobre']];
 const atual = (pg, c) => {
@@ -75,6 +76,7 @@ function rodape() {
     <p>© ${ANO} ${esc(MARCA.nome)}</p>
     <nav aria-label="Informação legal"><a href="${url('/termos/')}">Termos e condições</a><a href="${url('/privacidade/')}">Privacidade</a>${livroReclamacoes()}</nav>
   </div>
+  ${assinatura()}
 </footer>`;
 }
 

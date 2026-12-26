@@ -164,6 +164,7 @@ h1, h2, h3 { letter-spacing: -.005em; }
 .a-rodape__base nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .a-rodape__base a { text-decoration: none; }
 .a-rodape__base a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.assinatura-rd { font-size: 14px; color: var(--suave); }
 
 /* ——— peças comuns, vestidas para a A ——— */
 .pastilha:has(input:checked) { background: var(--texto); color: var(--fundo); }

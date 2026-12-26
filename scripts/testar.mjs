@@ -3,6 +3,7 @@
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { precoUnitario, conferir, escolhasIniciais, compravel, resumo, idLinha } from '../assets/js/regras.js';
+import { conferirAssinatura } from '../src/assinatura-r-digital.mjs';
 
 const raiz = new URL('..', import.meta.url).pathname;
 const ler = (f) => JSON.parse(readFileSync(join(raiz, f), 'utf8'));
@@ -70,6 +71,7 @@ if (existsSync(site)) {
     }
     ok(!/wa\.me\/351910490939[^"]*"[^>]*>[^<]*910\s?490\s?939/.test(h), `${rel}: o WhatsApp não mostra o número`);
     ok(!/<footer[\s\S]*NIF[\s\S]*<\/footer>/.test(h), `${rel}: o rodapé não leva o NIF`);
+    ok(!conferirAssinatura(h).length, `${rel}: ${conferirAssinatura(h).join('; ')}`);
   }
   ok(existsSync(join(site, 'assets/dados/loja.json')), 'os dados da loja para o carrinho existem');
 }

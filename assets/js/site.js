@@ -389,8 +389,7 @@ const ultimaLinha = $('footer [class$="__base"], footer [class*="__base "]');
 if (barra && ultimaLinha) {
   const ver = () => {
     const r = ultimaLinha.getBoundingClientRect();
-    const descanso = innerHeight - barra.offsetHeight - 12;
-    barra.classList.toggle('no-fim', r.top < innerHeight && r.bottom > descanso - 8);
+    barra.classList.toggle('no-fim', r.top < innerHeight);
   };
   ver();
   addEventListener('scroll', ver, { passive: true });

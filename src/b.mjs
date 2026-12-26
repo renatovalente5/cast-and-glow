@@ -15,6 +15,7 @@ import { paginasDeTexto } from './textos.mjs';
 import { ldInicio } from './layout.mjs';
 import { restaurarLugar } from './lugar.mjs';
 import { livroReclamacoes } from '../legal-comum/index.mjs';
+import { assinatura } from './assinatura-r-digital.mjs';
 
 const MENU = [['/', 'Início'], ['/loja/', 'Loja'], ...CATEGORIAS.map((c) => [`/loja/${c.id}/`, c.nome]), ['/eventos/', 'Eventos'], ['/sobre/', 'Sobre'], ['/contactos/', 'Contactos']];
 
@@ -60,6 +61,7 @@ function rodape() {
     <p>© ${ANO} ${esc(MARCA.nome)}</p>
     <nav aria-label="Informação legal"><a href="${url('/termos/')}">Termos e condições</a><a href="${url('/privacidade/')}">Privacidade</a>${livroReclamacoes()}</nav>
   </div>
+  ${assinatura({ tom: 'preto' })}
 </footer>`;
 }
 

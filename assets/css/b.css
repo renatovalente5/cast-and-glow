@@ -166,6 +166,7 @@ body { font-size: 17px; }
 .b-rodape__base nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 .b-rodape__base a { text-decoration: none; }
 .b-rodape__base a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.assinatura-rd { font-size: 14px; color: var(--suave); }
 
 /* ——— peças comuns, vestidas para a B ——— */
 .pastilha { background: transparent; }
