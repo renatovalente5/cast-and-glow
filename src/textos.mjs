@@ -103,7 +103,7 @@ ${identificacao(e)}
 <h2>Que dados e para quê</h2>
 <ul>
   <li><strong>Encomendas:</strong> nome, email, telemóvel, NIF (se o der) e morada, para fazer, enviar e faturar a encomenda (execução do contrato e obrigações fiscais). Guardamos as encomendas 10 anos, como a lei fiscal obriga.</li>
-  <li><strong>Mensagens e pedidos de orçamento:</strong> o que nos escreve no WhatsApp, por email ou no Instagram, para responder (12 meses).</li>
+  <li><strong>Mensagens e pedidos de orçamento:</strong> o que nos escreve no WhatsApp, por email ou no Instagram, para responder. Guardamos estas mensagens enquanto fizerem falta para isso.</li>
   <li><strong>Carrinho:</strong> fica guardado só no seu browser (armazenamento local), para não o perder entre páginas. Não usamos cookies nem estatísticas.</li>
 </ul>
 <h2>A quem os damos</h2>
